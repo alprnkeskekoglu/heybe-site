@@ -7,5 +7,11 @@
   "cpi": { "yearly": 0.3008, "month": "2026-11", "source": "TÜİK" },
   "minAppVersion": "1.0",
   "fundListSource": { "name": "TEFAS", "url": "https://www.tefas.gov.tr/api/funds/fonGetiriBazliBilgiGetir" },
-  "supportEmail": ""
+  "supportEmail": "",
+  "policyRate": { "rate": 0.36, "previous": 0.36, "decidedAt": "2026-12-10" },
+  "analytics": { "appID": "09CB5299-7A99-4261-89AC-87945F36ECF1", "namespace": "com.alperenkeskekoglu" },
+  "legal": {
+    "privacy": "https://alprnkeskekoglu.github.io/heybe-site/gizlilik.html",
+    "terms": "https://alprnkeskekoglu.github.io/heybe-site/kosullar.html"
+  }
 }
