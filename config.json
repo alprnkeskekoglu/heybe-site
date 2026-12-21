@@ -5,5 +5,7 @@
   "codeMap": {},
   "withholding": { "deposit6m": 0.175, "deposit1y": 0.15, "depositLong": 0.10, "fundDebt": 0.175, "fundEquity": 0.0 },
   "cpi": { "yearly": 0.3008, "month": "2026-11", "source": "TÜİK" },
-  "minAppVersion": "1.0"
+  "minAppVersion": "1.0",
+  "fundListSource": { "name": "TEFAS", "url": "https://www.tefas.gov.tr/api/funds/fonGetiriBazliBilgiGetir" },
+  "supportEmail": ""
 }
